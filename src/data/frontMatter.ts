@@ -83,6 +83,7 @@ export const FRONT_MATTER_SECTIONS: FrontMatterSection[] = [
         focus: 'హాస్యం · కథనం',
         month: 'జనవరి',
         page: '22–33',
+        lessonId: 'te-c4-l08',
       },
       {
         sno: '9',
@@ -90,6 +91,7 @@ export const FRONT_MATTER_SECTIONS: FrontMatterSection[] = [
         focus: 'సామాజిక అంశం · పద్యకథ',
         month: 'ఫిబ్రవరి',
         page: '34–43',
+        lessonId: 'te-c4-l09',
       },
       {
         sno: '10',
@@ -99,7 +101,7 @@ export const FRONT_MATTER_SECTIONS: FrontMatterSection[] = [
         page: '44',
       },
     ],
-    indexNote: 'పునశ్చరణ: మార్చి, ఏప్రిల్ · పాఠం 6 పూర్తయింది · పాఠం 7 పార్ట్ 1 (pp. 12–17) చేర్చబడింది.',
+    indexNote: 'పునశ్చరణ: మార్చి, ఏప్రిల్ · తెలుగు వికాసం – 4 (పేజీలు 1–44) మొత్తం పూర్తయింది!',
   },
   {
     id: 'preface',
@@ -383,14 +385,161 @@ export const FRONT_MATTER_SECTIONS: FrontMatterSection[] = [
     ],
   },
   {
+    id: 'mindmap-te',
+    label: 'భావనాపటం',
+    emoji: '🧠',
+    title: 'భావనా పటం – 4వ తరగతి (పేజీ 44)',
+    subtitle: 'తెలుగు వికాసం · పాఠాలు 6–9 (CG-1 నుండి CG-5 సమగ్ర సమీక్ష)',
+    image: '/images/textbook/telugu/back/c4_mindmap_telugu.jpg',
+    speakLang: 'te-IN',
+    groupedBullets: [
+      {
+        group: 'CG-1: మౌఖిక భాషా నైపుణ్యాల అభివృద్ధి',
+        items: [
+          '1. సంక్రాంతి పండుగ గురించి సొంతమాటల్లో చెప్పగలరు.',
+          '2. పద్యాలను రాగయుక్తంగా, భావయుక్తంగా పాడగలరు. భావాలను సొంతమాటల్లో చెప్పగలరు.',
+          '3. బారిష్టర్ పార్వతీశం పాఠంలోని సంఘటనలను సొంతమాటల్లో చెప్పగలరు.',
+          '4. రాజు – కవి పాఠం సారాంశాన్ని సొంతమాటల్లో చెప్పగలరు.',
+        ],
+      },
+      {
+        group: 'CG-2: చదివి అర్థం చేసుకోవడం–వ్యక్తపరచడం',
+        items: [
+          '1. ముగ్గుల్లో సంక్రాంతిపాఠాన్ని ధారాళంగా చదవగలరు. ప్రశ్నలకు జవాబులు చెప్పగలరు, రాయగలరు.',
+          '2. పద్యరత్నాలలోని పద్యాలకు భావాలను చదివి అర్థం చేసుకోగలరు. ప్రశ్నలకు జవాబులు రాయగలరు.',
+          '3. బారిష్టర్ పార్వతీశం పాఠాన్ని ధారాళంగా చదవగలరు. గేయకథను చదివి ప్రశ్నలకు జవాబులు రాయగలరు.',
+          '4. రాజు–కవి పద్య భావాలను చదవగలరు. పేరాను చదివి, ప్రశ్నలకు జవాబులు రాయగలరు.',
+        ],
+      },
+      {
+        group: 'CG-3: స్వీయరచన సామర్థ్యం అభివృద్ధి',
+        items: [
+          '1. సంక్రాంతి పండుగ విశిష్టతను రాయగలరు. విశేషణాలను ఉపయోగించి సొంతవాక్యాలు రాయగలరు.',
+          '2. పద్య భావాలను సొంత మాటలలో రాయగలరు. భూత, భవిష్యత్, వర్తమాన కాలాలను అవగాహన చేసుకొని, క్రియాపదాలను రాయగలరు.',
+          '3. బారిష్టర్ పార్వతీశం పాఠంలోని సంఘటనలను సొంతమాటల్లో రాయగలరు. సమాపక, అసమాపక క్రియలను ఉపయోగించి వాక్యాలు రాయగలరు.',
+          '4. రాజు – కవి పాఠంలోని పాత్రల గురించి సొంతమాటల్లో రాయగలరు. నామవాచకం, సర్వనామం, క్రియ, విశేషణాలను గుర్తించి రాయగలరు.',
+        ],
+      },
+      {
+        group: 'CG-4: పదజాలాభివృద్ధి',
+        items: [
+          '1. ముగ్గుల్లో సంక్రాంతి పాఠ్యపదాలకు అర్థాలను రాయగలరు. వాటితో సొంత వాక్యాలు రాయగలరు.',
+          '2. పద్యరత్నాలలోని పద్యభావాలకు పాదాలను గుర్తించి, వాటిలోని పదాలకు అర్థాలు రాయగలరు.',
+          '3. ఒకే హల్లును ఉపయోగించి అర్థవంతమైన వాక్యాలను రాయగలరు.',
+          '4. రాజు–కవి పాఠంలోని పదాలకు అర్థాలు రాసి, సొంత వాక్యాలు రాయగలరు.',
+        ],
+      },
+      {
+        group: 'CG-5: పఠనాసక్తి – పఠనాభిరుచి',
+        items: [
+          '1. సౌరమానం, చాంద్రమానం గురించి తెలుసుకుంటారు. మరింత సమాచారం కొరకు గ్రంథాలయ పుస్తకాలు చదవగలరు.',
+          '2. పరోపకార జీవుల గురించి తెలుసుకుంటారు. మరింత సమాచారంకొరకు గ్రంథాలయ పుస్తకాలు చదవగలరు.',
+          '3. భారతీయ రైల్వే వ్యవస్థ గురించి తెలుసుకుంటారు. మరింత సమాచారం కొరకు గ్రంథాలయ పుస్తకాలు చదవగలరు.',
+          '4. శ్రీకృష్ణదేవరాయలవారి గురించి తెలుసుకుంటారు. మరింత సమాచారం కొరకు గ్రంథాలయ పుస్తకాలు చదవగలరు.',
+        ],
+      },
+    ],
+  },
+  {
     id: 'en-index',
-    label: 'English Index',
+    label: 'Contents',
     emoji: '📑',
-    title: 'English – Blossoms – 4 (Contents)',
-    subtitle: 'Pages 45–107 · Ready for English PDF batch upload',
+    title: 'BLOSSOMS – 4 · English Reader (Semester-2)',
+    subtitle: 'Contents (Page 45) · QR: Teacher T4V8T5 · Student Q5Q1M6',
+    speakLang: 'en-IN',
+    indexRows: [
+      {
+        sno: '5',
+        title: 'The Magic Fish',
+        focus: 'Greed brings grief · Past Tense & Present Continuous',
+        month: 'November',
+        page: '47–61',
+        lessonId: 'en-c4-u05',
+      },
+      {
+        sno: '6',
+        title: 'The Seed of Truth',
+        focus: 'Honesty is the best policy · Future Tense',
+        month: 'December',
+        page: '62–74',
+        lessonId: 'en-c4-u06',
+      },
+      {
+        sno: '7',
+        title: 'Birbal Caught the Thief',
+        focus: 'Wisdom & wit · Past Continuous & Subject-Verb',
+        month: 'Dec–Jan',
+        page: '75–87',
+        lessonId: 'en-c4-u07',
+      },
+      {
+        sno: '8',
+        title: 'The Tree and the River',
+        focus: 'Unit 8 · Pending Part 5 PDF',
+        month: 'February',
+        page: '88–106',
+      },
+      {
+        sno: '9',
+        title: 'Revision',
+        focus: 'Comprehensive review',
+        month: 'Mar–Apr',
+        page: '—',
+      },
+      {
+        sno: '10',
+        title: 'Mind Map',
+        focus: 'Visual summary of Units 5–8',
+        page: '107',
+      },
+    ],
+    indexNote: 'Units 5 & 6 (pp. 47–74) are 100% complete · Unit 7 Part 1 (pp. 75–80) is added.',
+  },
+  {
+    id: 'en-goals',
+    label: 'NEP & Goals',
+    emoji: '🎯',
+    title: 'National Education Policy 2020 — Language & Literacy Goals',
+    subtitle: 'Page 46 · CG-1 to CG-4 (C-1.1 to C-4.1)',
     speakLang: 'en-IN',
     paragraphs: [
-      'According to the Semester-2 Languages Textbook overview (Page i), English – Blossoms – 4 covers printed pages 45–107. Upload its Contents & units in upcoming parts to populate clickable lessons here.',
+      'This textbook is prepared in accordance with the National Education Policy (NEP) 2020 and the National Curriculum Framework for School Education (NCF-SE) 2023, highlighting the key principles and goals of language education. Language education lies at the heart of children’s thinking, communication, and cultural understanding. Language helps learners express ideas, understand others, and connect with their family, community, nation, and the wider world.',
+      'As emphasized in NEP 2020, learning languages strengthens oracy and literacy, builds effective communication skills, and supports creative expression. Multilingual learning enhances children’s thinking abilities, cultural awareness, and respect for diversity. Language education also helps children develop a strong sense of identity and belonging, while appreciating different cultures and traditions.',
+    ],
+    groupedBullets: [
+      {
+        group: 'CG-1: Sustains effective communication skills for day-to-day interactions, enhancing their oral ability to express ideas',
+        items: [
+          'C-1.1: Listens to poems, stories and conversations, and identifies important ideas in them',
+          'C-1.2: Comprehends narrated/read out stories, and identifies characters, storyline, and key aspects',
+          'C-1.3: Converses meaningfully and coherently',
+          'C-1.4: Makes oral presentations and participates in group discussions',
+        ],
+      },
+      {
+        group: 'CG-2: Develops fluency in reading and the ability to read with comprehension',
+        items: [
+          'C-2.1: Develops further phonological awareness by blending phonemes or syllables into words and segmenting words into phonemes or syllables',
+          'C-2.2: Examines the basic structure of the text and recognises words and sentences in print, and basic punctuation marks',
+          'C-2.3: Reads stories and passages fluently and accurately with appropriate pauses',
+          'C-2.4: Comprehends the meaning of stories, poems, and story posters',
+          'C-2.5: Demonstrates interest in picking up and reading a variety of children’s books',
+        ],
+      },
+      {
+        group: 'CG-3: Develops the ability to express understanding, experiences, feelings and ideas in writing',
+        items: [
+          'C-3.1: Writes a paragraph to express understanding and experiences',
+          'C-3.2: Creates simple posters, invites, and instructions, with appropriate information and purpose',
+          'C-3.3: Writes stories, poems, and conversations based on imagination and experiences',
+        ],
+      },
+      {
+        group: 'CG-4: Develops a wide range of vocabulary in various contexts and through different sources',
+        items: [
+          'C-4.1: Discusses meanings of words and develops vocabulary by listening to and reading a variety of texts in other content areas',
+        ],
+      },
     ],
   },
   {

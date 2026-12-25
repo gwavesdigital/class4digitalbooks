@@ -1,7 +1,7 @@
 import type {UnitLesson} from '../../types/curriculum';
 
 /**
- * Class 4 తెలుగు — పాఠం 7: పద్యరత్నాలు (పార్ట్ 1)
+ * Class 4 తెలుగు — పాఠం 7: పద్యరత్నాలు (పూర్తి)
  * Interactive Companion Practice (Official WB pages will be merged when WB PDF is uploaded)
  */
 export const lesson07: UnitLesson = {
@@ -9,10 +9,10 @@ export const lesson07: UnitLesson = {
   subject: 'telugu',
   number: 'పాఠం 7',
   title: 'పద్యరత్నాలు',
-  subtitle: 'నైతిక విలువలు · TB పార్ట్ 1 (pp. 12–17)',
+  subtitle: 'నైతిక విలువలు · TB పూర్తి (pp. 12–21)',
   month: 'డిసెంబర్',
-  pages: '12–17',
-  focusBadge: 'శతక పద్యాలు',
+  pages: '12–21',
+  focusBadge: 'శతక పద్యాలు · కాలాలు',
   lang: 'te-IN',
   steps: [
     {
@@ -52,6 +52,29 @@ export const lesson07: UnitLesson = {
       },
     },
     {
+      id: 'sort-tenses',
+      label: 'కాలాలు',
+      emoji: '⏱️',
+      block: {
+        type: 'sort',
+        title: 'క్రియా పదాలను సరైన కాలంలో వేయండి',
+        instruction: 'ప్రతి వాక్యం జరిగిన పనా, జరుగుతున్న పనా, జరగబోయే పనా గుర్తించండి.',
+        buckets: [
+          {id: 'past', label: 'భూతకాలం', color: '#2466a8'},
+          {id: 'present', label: 'వర్తమానకాలం', color: '#1b7a45'},
+          {id: 'future', label: 'భవిష్యత్కాలం', color: '#c45a1b'},
+        ],
+        items: [
+          {id: 't1', label: 'గీత నాట్యం చేసింది.', bucketId: 'past', emoji: '⏮️'},
+          {id: 't2', label: 'పిల్లి పాలు తాగింది.', bucketId: 'past', emoji: '⏮️'},
+          {id: 't3', label: 'వారు క్రికెట్ ఆడుతున్నారు.', bucketId: 'present', emoji: '▶️'},
+          {id: 't4', label: 'మేము బజారుకు వెళ్తున్నాము.', bucketId: 'present', emoji: '▶️'},
+          {id: 't5', label: 'రేపు మా నాన్న కొత్త పుస్తకాలు తెస్తాడు.', bucketId: 'future', emoji: '⏭️'},
+          {id: 't6', label: 'మేము వచ్చే ఆదివారం తిరుపతి వెళ్తాము.', bucketId: 'future', emoji: '⏭️'},
+        ],
+      },
+    },
+    {
       id: 'quiz-poems',
       label: 'క్విజ్',
       emoji: '❓',
@@ -82,6 +105,18 @@ export const lesson07: UnitLesson = {
             prompt: 'మంచివారి స్నేహం ఏ నీడలా మెల్లగా వృద్ధిచెందుతుంది?',
             options: ['రాత్రి నీడ', 'ఉదయపు నీడ', 'మధ్యాహ్నం ఎండలో నీడ', 'చీకటి నీడ'],
             correctIndex: 2,
+          },
+          {
+            id: 'q5',
+            prompt: '‘వీరగంధం’ గేయాన్ని రాసిన ‘కవిరాజు’ ఎవరు?',
+            options: ['బద్దెన', 'త్రిపురనేని రామస్వామి', 'అడవి బాపిరాజు', 'గుర్రం జాషువా'],
+            correctIndex: 1,
+          },
+          {
+            id: 'q6',
+            prompt: '‘మేము బజారుకు వెళ్ళి పుస్తకాలు కొన్నాము.’ — ఇది ఏ కాలం?',
+            options: ['భూతకాలం', 'వర్తమానకాలం', 'భవిష్యత్కాలం', 'ఏదీ కాదు'],
+            correctIndex: 0,
           },
         ],
       },

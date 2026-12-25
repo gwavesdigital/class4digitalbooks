@@ -28,7 +28,7 @@ const META: Record<
 > = {
   telugu: {
     title: 'తెలుగు — 4వ తరగతి',
-    subtitle: 'TB & WB సమీకృతం · పాఠాలు త్వరలో',
+    subtitle: 'తెలుగు వికాసం · TB పూర్తి (pp. 1–44) · WB త్వరలో',
     emoji: '📖',
     accent: 'from-[#1b7a45] to-[#269658]',
     batchHint: '4TB_TE_L1_p1-16.pdf & 4WB_TE_L1_p1-14.pdf',
@@ -37,7 +37,7 @@ const META: Record<
   },
   english: {
     title: 'English — Class 4',
-    subtitle: 'Textbook & Workbook · Ready for Upload',
+    subtitle: 'Blossoms – 4 · Units 5–6 Complete, Unit 7 Part 1 (pp. 45–80)',
     emoji: '🔤',
     accent: 'from-[#2466a8] to-[#3480cb]',
     batchHint: '4TB_EN_U1_p1-18.pdf & 4WB_EN_U1_p1-16.pdf',
@@ -156,7 +156,7 @@ export const SubjectHubView: React.FC<SubjectHubViewProps> = ({
 
       {/* Telugu shared Front Matter quick links */}
       {subject === 'telugu' && onOpenFrontMatter && (
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+        <div className="grid grid-cols-3 gap-2">
           {[
             {id: 'cover', emoji: '📘', label: 'ముఖచిత్రం'},
             {id: 'index', emoji: '🗂️', label: 'విషయసూచిక'},
@@ -166,6 +166,7 @@ export const SubjectHubView: React.FC<SubjectHubViewProps> = ({
             {id: 'gandhi', emoji: '🕊️', label: 'NEP & గాంధీజీ'},
             {id: 'goals', emoji: '🎯', label: 'పాఠ్య లక్ష్యాలు'},
             {id: 'outcomes', emoji: '🌟', label: 'అభ్యసన ఫలితాలు'},
+            {id: 'mindmap-te', emoji: '🧠', label: 'భావనాపటం'},
           ].map((item) => (
             <button
               key={item.id}
@@ -182,22 +183,32 @@ export const SubjectHubView: React.FC<SubjectHubViewProps> = ({
 
       {/* English / Maths / EVS quick front-matter link */}
       {subject !== 'telugu' && onOpenFrontMatter && (
-        <div className="grid grid-cols-2 gap-2">
+        <div className={`grid gap-2 ${subject === 'english' ? 'grid-cols-3' : 'grid-cols-2'}`}>
           <button
             type="button"
             onClick={() => onOpenFrontMatter(`${subject === 'english' ? 'en' : subject === 'maths' ? 'ma' : 'evs'}-index`)}
-            className="flex min-h-[44px] items-center justify-center gap-2 rounded-2xl border border-[#cde3d5] bg-white px-3 py-2.5 text-xs font-extrabold text-[#17302b] hover:bg-[#eef8f1] transition cursor-pointer"
+            className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-2xl border border-[#cde3d5] bg-white px-2.5 py-2.5 text-xs font-extrabold text-[#17302b] hover:bg-[#eef8f1] transition cursor-pointer"
           >
             <span>📑</span>
-            <span className="whitespace-nowrap">Contents / విషయసూచిక</span>
+            <span className="whitespace-nowrap">{subject === 'english' ? 'Contents' : 'Contents / విషయసూచిక'}</span>
           </button>
+          {subject === 'english' && (
+            <button
+              type="button"
+              onClick={() => onOpenFrontMatter('en-goals')}
+              className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-2xl border border-[#cde3d5] bg-white px-2.5 py-2.5 text-xs font-extrabold text-[#17302b] hover:bg-[#eef8f1] transition cursor-pointer"
+            >
+              <span>🎯</span>
+              <span className="whitespace-nowrap">NEP & Goals</span>
+            </button>
+          )}
           <button
             type="button"
             onClick={() => onOpenFrontMatter('songs')}
-            className="flex min-h-[44px] items-center justify-center gap-2 rounded-2xl border border-[#cde3d5] bg-white px-3 py-2.5 text-xs font-extrabold text-[#17302b] hover:bg-[#eef8f1] transition cursor-pointer"
+            className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-2xl border border-[#cde3d5] bg-white px-2.5 py-2.5 text-xs font-extrabold text-[#17302b] hover:bg-[#eef8f1] transition cursor-pointer"
           >
             <span>🇮🇳</span>
-            <span className="whitespace-nowrap">గీతాలు & ప్రతిజ్ఞ</span>
+            <span className="whitespace-nowrap">{subject === 'english' ? 'Anthem' : 'గీతాలు & ప్రతిజ్ఞ'}</span>
           </button>
         </div>
       )}
