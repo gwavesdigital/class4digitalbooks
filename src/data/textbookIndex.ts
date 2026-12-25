@@ -6,10 +6,11 @@ import {teC4L09Tb} from './telugu/lesson09.tb';
 import {enC4U05Tb} from './english/unit05.tb';
 import {enC4U06Tb} from './english/unit06.tb';
 import {enC4U07Tb} from './english/unit07.tb';
+import {enC4U08Tb} from './english/unit08.tb';
 
 /**
  * Central registry linking each Class 4 Workbook lesson ID to its paired
- * interactive Textbook module (`te-c4-l06`–`te-c4-l09`, `en-c4-u05`–`en-c4-u07`, ...).
+ * interactive Textbook module (`te-c4-l06`–`te-c4-l09`, `en-c4-u05`–`en-c4-u08`, ...).
  */
 export const TEXTBOOK_LESSONS: Record<string, TextbookLesson> = {
   [teC4L06Tb.id]: teC4L06Tb,
@@ -19,6 +20,7 @@ export const TEXTBOOK_LESSONS: Record<string, TextbookLesson> = {
   [enC4U05Tb.id]: enC4U05Tb,
   [enC4U06Tb.id]: enC4U06Tb,
   [enC4U07Tb.id]: enC4U07Tb,
+  [enC4U08Tb.id]: enC4U08Tb,
 };
 
 export function getTextbookLesson(lessonId: string): TextbookLesson | undefined {

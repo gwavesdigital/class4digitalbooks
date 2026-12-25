@@ -37,7 +37,7 @@ const META: Record<
   },
   english: {
     title: 'English — Class 4',
-    subtitle: 'Blossoms – 4 · Units 5–6 Complete, Unit 7 Part 1 (pp. 45–80)',
+    subtitle: 'Blossoms – 4 · TB Complete (pp. 45–107) · WB త్వరలో',
     emoji: '🔤',
     accent: 'from-[#2466a8] to-[#3480cb]',
     batchHint: '4TB_EN_U1_p1-18.pdf & 4WB_EN_U1_p1-16.pdf',
@@ -183,7 +183,7 @@ export const SubjectHubView: React.FC<SubjectHubViewProps> = ({
 
       {/* English / Maths / EVS quick front-matter link */}
       {subject !== 'telugu' && onOpenFrontMatter && (
-        <div className={`grid gap-2 ${subject === 'english' ? 'grid-cols-3' : 'grid-cols-2'}`}>
+        <div className={`grid gap-2 ${subject === 'english' ? 'grid-cols-3 sm:grid-cols-5' : 'grid-cols-2'}`}>
           <button
             type="button"
             onClick={() => onOpenFrontMatter(`${subject === 'english' ? 'en' : subject === 'maths' ? 'ma' : 'evs'}-index`)}
@@ -193,14 +193,32 @@ export const SubjectHubView: React.FC<SubjectHubViewProps> = ({
             <span className="whitespace-nowrap">{subject === 'english' ? 'Contents' : 'Contents / విషయసూచిక'}</span>
           </button>
           {subject === 'english' && (
-            <button
-              type="button"
-              onClick={() => onOpenFrontMatter('en-goals')}
-              className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-2xl border border-[#cde3d5] bg-white px-2.5 py-2.5 text-xs font-extrabold text-[#17302b] hover:bg-[#eef8f1] transition cursor-pointer"
-            >
-              <span>🎯</span>
-              <span className="whitespace-nowrap">NEP & Goals</span>
-            </button>
+            <>
+              <button
+                type="button"
+                onClick={() => onOpenFrontMatter('en-goals')}
+                className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-2xl border border-[#cde3d5] bg-white px-2.5 py-2.5 text-xs font-extrabold text-[#17302b] hover:bg-[#eef8f1] transition cursor-pointer"
+              >
+                <span>🎯</span>
+                <span className="whitespace-nowrap">NEP & Goals</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => onOpenFrontMatter('en-mindmap')}
+                className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-2xl border border-[#cde3d5] bg-white px-2.5 py-2.5 text-xs font-extrabold text-[#17302b] hover:bg-[#eef8f1] transition cursor-pointer"
+              >
+                <span>🧠</span>
+                <span className="whitespace-nowrap">Mind Map</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => onOpenFrontMatter('en-duties')}
+                className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-2xl border border-[#cde3d5] bg-white px-2.5 py-2.5 text-xs font-extrabold text-[#17302b] hover:bg-[#eef8f1] transition cursor-pointer"
+              >
+                <span>⚖️</span>
+                <span className="whitespace-nowrap">Duties & RTE</span>
+              </button>
+            </>
           )}
           <button
             type="button"

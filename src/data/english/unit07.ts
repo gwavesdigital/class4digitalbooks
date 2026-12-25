@@ -1,7 +1,7 @@
 import type {UnitLesson} from '../../types/curriculum';
 
 /**
- * Class 4 English — Unit 7: Birbal Caught the Thief (Part 1)
+ * Class 4 English — Unit 7: Birbal Caught the Thief (COMPLETE)
  * Interactive Companion Practice (Official WB pages will be merged when WB PDF is uploaded)
  */
 export const unit07: UnitLesson = {
@@ -9,10 +9,10 @@ export const unit07: UnitLesson = {
   subject: 'english',
   number: 'Unit 7',
   title: 'Birbal Caught the Thief',
-  subtitle: 'Wisdom & wit · TB Part 1 (pp. 75–80)',
+  subtitle: 'Wisdom & wit · TB Complete (pp. 75–87)',
   month: 'Dec–Jan',
-  pages: '75–80',
-  focusBadge: 'Word Web · ABC Order',
+  pages: '75–87',
+  focusBadge: 'Past Continuous · Apostrophe',
   lang: 'en-IN',
   steps: [
     {
@@ -30,6 +30,28 @@ export const unit07: UnitLesson = {
           {id: 'g4', left: 'narrated', right: 'told / described'},
           {id: 'g5', left: 'stolen', right: 'taken away secretly'},
           {id: 'g6', left: 'trick', right: 'an act of cleverness'},
+        ],
+      },
+    },
+    {
+      id: 'sort-apostrophe',
+      label: 'Apostrophe',
+      emoji: '🧺',
+      block: {
+        type: 'sort',
+        title: 'Possession vs Contraction',
+        instruction: 'Sort each word into Possession (belongs to someone) or Contraction (shortened form).',
+        buckets: [
+          {id: 'poss', label: 'Possession', color: '#1b7a45'},
+          {id: 'cont', label: 'Contraction', color: '#2466a8'},
+        ],
+        items: [
+          {id: 'a1', label: 'Kamala’s pen', bucketId: 'poss', emoji: '🖊️'},
+          {id: 'a2', label: 'doctor’s room', bucketId: 'poss', emoji: '🏥'},
+          {id: 'a3', label: 'merchant’s house', bucketId: 'poss', emoji: '🏠'},
+          {id: 'a4', label: 'isn’t', bucketId: 'cont', emoji: '✂️'},
+          {id: 'a5', label: 'won’t', bucketId: 'cont', emoji: '✂️'},
+          {id: 'a6', label: 'couldn’t', bucketId: 'cont', emoji: '✂️'},
         ],
       },
     },
@@ -64,6 +86,18 @@ export const unit07: UnitLesson = {
             prompt: 'What does ‘precious’ mean?',
             options: ['cheap', 'highly valuable', 'broken', 'ordinary'],
             correctIndex: 1,
+          },
+          {
+            id: 'q5',
+            prompt: 'The children _________ playing in the playground yesterday.',
+            options: ['was', 'were', 'am', 'is'],
+            correctIndex: 1,
+          },
+          {
+            id: 'q6',
+            prompt: 'Where did the crow keep its new food after Chirpy’s advice?',
+            options: ['In the dry pond', 'Under the sand', 'In a hollow tree', 'In a pot'],
+            correctIndex: 2,
           },
         ],
       },

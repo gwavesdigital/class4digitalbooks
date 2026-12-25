@@ -1,21 +1,19 @@
 import type {TextbookLesson} from '../../types/textbook';
 
 /**
- * Class 4 English – Blossoms – 4 (Semester 2) — Unit 7: Birbal Caught the Thief (Part 1)
- * Source: 4 TB Telugu + English Part 4 (PDF pp. 10–15 · Printed pp. 75–80 of 75–87)
- * Remaining pp. 81–87 will be added from Part 5 PDF.
+ * Class 4 English – Blossoms – 4 (Semester 2) — Unit 7: Birbal Caught the Thief
+ * Source: 4 TB Telugu + English Parts 4–5 (Printed pp. 75–87) — COMPLETE
  */
 export const enC4U07Tb: TextbookLesson = {
   id: 'en-c4-u07',
   subject: 'english',
   number: 'Unit 7',
   title: 'Birbal Caught the Thief',
-  subtitle: 'Wisdom & wit · Past Continuous Tense (QR: C2N8E3)',
-  pages: 'Pages 75–80 (Part 1)',
-  focusBadge: 'Word Web · Alphabetical Order',
+  subtitle: 'Wisdom & wit · Past Continuous & Apostrophes (QR: C2N8E3)',
+  pages: 'Pages 75–87',
+  focusBadge: 'was/were + -ing · Apostrophe',
   lang: 'en-IN',
-  partStatus: 'partial',
-  continuedInPart: 'Part 5 PDF',
+  partStatus: 'complete',
   steps: [
     {
       id: 'interact',
@@ -180,14 +178,134 @@ export const enC4U07Tb: TextbookLesson = {
       },
     },
     {
-      id: 'continued',
-      label: 'Continued',
-      emoji: '➡️',
+      id: 'spelling-past-cont',
+      label: 'Past Continuous',
+      emoji: '⏪',
       card: {
-        type: 'continued',
-        nextPartLabel: 'Part 5 PDF',
-        pendingPages: 'Pages 81–87',
-        note: 'Past Continuous Tense, Subject-Verb agreement, “Wisdom of Chirpy”, invitation card writing, and Let us Practise for Unit 7 will be added from Part 5 PDF.',
+        type: 'domain-map',
+        title: 'Activity 7 Spelling & Past Continuous Tense (Pages 81–82)',
+        rows: [
+          {domain: 'Activity 7: Correct Spellings', activity: 'shouted · thief · diamond · precious · denied · moment'},
+          {domain: 'was + -ing', activity: 'For ‘I’ and all singular subjects (e.g., When the merchant was sleeping, Vimala was watching T.V., I was cutting vegetables.)'},
+          {domain: 'were + -ing', activity: 'For ‘you’ and all plural subjects (e.g., They were walking slowly, The children were playing in the playground.)'},
+          {domain: 'Activity 8 (I) Paragraph', activity: 'Ram and Ravi were making paper boats · Janaki and Kavita were drawing pictures · Ashok and Gopi were talking · Madhu was reading · Sheela was writing notes.'},
+          {domain: 'Activity 8 (II) Fill Blanks', activity: '1. Sarada was writing · 2. he was running · 3. Mamata was reading · 4. The children were making · 5. Razia was dancing.'},
+        ],
+      },
+    },
+    {
+      id: 'chirpy',
+      label: 'Chirpy & Crow',
+      emoji: '🐦',
+      card: {
+        type: 'listen-story',
+        title: 'Activity 9 — Chirpy and The Crow (Pages 82–83)',
+        prompts: [
+          '1. Who was the wise character in the story?',
+          '2. Why was the crow crying?',
+          '3. Where did the crow keep the newly collected food?',
+        ],
+        image: '/images/textbook/english/u07/u07_chirpy_crow.jpg',
+        imageAlt: 'Chirpy the sparrow giving wise advice to the crow',
+        story: [
+          'Chirpy, a small sparrow, saw a crow crying near a dry pond. The crow had stored all its food in the pond, thinking it would stay fresh and cool. But when the pond dried up, he lost everything.',
+          'Chirpy gently said, “Wisdom means using your knowledge in the right way. Store your food in a safe place”. The crow listened to the Chirpy’s advice and kept new food in a hollow tree. He learned the value of listening to other’s wisdom.',
+        ],
+      },
+    },
+    {
+      id: 'apostrophe',
+      label: 'Apostrophe',
+      emoji: '’',
+      card: {
+        type: 'domain-map',
+        title: 'Let us Write — Apostrophe (Possession & Contractions) (Pages 83–84)',
+        rows: [
+          {domain: 'Possession (with nouns)', activity: 'Kamala’s pen · Rama’s book · boy’s head · doctor’s room · parrot’s beak · merchant’s house · servant’s stick'},
+          {domain: 'Contractions (set 1)', activity: 'is not = isn’t · are not = aren’t · was not = wasn’t · do not = don’t · cannot = can’t'},
+          {domain: 'Contractions (set 2)', activity: 'has not = hasn’t · will not = won’t · have not = haven’t · should not = shouldn’t · would not = wouldn’t'},
+        ],
+      },
+    },
+    {
+      id: 'invitation',
+      label: 'Invitation',
+      emoji: '💌',
+      card: {
+        type: 'domain-map',
+        title: 'Invitation, Annual Day & Tongue Twister (Pages 84–85)',
+        rows: [
+          {domain: 'Mega Parents-Teachers Meeting', activity: 'Date: 25-11-2026 · Dear Parent, A Mega Parents-Teachers Meeting will be held on 05-12-2026 at 9.00 a.m. at M.P.P.S. Gandhi Nagar, Chirala Mandal. Mandal Educational Officer, Chirala will attend as the Chief Guest. After the meeting, cultural activities will be performed by students. All parents are requested to attend without fail. — Headmaster.'},
+          {domain: 'Activity 10: Annual Day', activity: 'Prepare an invitation on your own for the School Annual Day Celebration (include Date, Time, Venue, Chief Guest).'},
+          {domain: 'Activity 11: Tongue Twister', activity: 'One one was a racehorse. / Two two was one too. / One one won one race. / Two two won one too.'},
+          {domain: 'Activity 12: Let us Do', activity: 'Ask your parents or grandparents to tell you a story reflecting wisdom/cleverness and share it with friends.'},
+        ],
+      },
+    },
+    {
+      id: 'practise',
+      label: 'Let us Practise',
+      emoji: '📝',
+      card: {
+        type: 'tb-check',
+        title: 'Let us Practise — All 20 Questions (Pages 86–87)',
+        subtitle: 'Vocabulary · Past Continuous · Apostrophe · Chirpy · Invitation',
+        items: [
+          {
+            kind: 'mcq',
+            id: 'u07-p1',
+            number: 1,
+            prompt: 'Gold is a precious metal. What is the meaning of ‘precious’?',
+            options: [{label: 'A) Cheap'}, {label: 'B) Valueless'}, {label: 'C) Highly valuable'}, {label: 'D) Heavy'}],
+            correctIndex: 2,
+          },
+          {
+            kind: 'reveal-answer',
+            id: 'u07-p2',
+            number: 2,
+            prompt: '2. Missing letters (‘buys and sells goods’): m _ rch _ nt · 3. Apostrophe: i. isn’t · ii. Kamala’s pen · 4. ABC order: incident, court, rich, diamond · 9. Spellings: theaf, daimond, presious, momant',
+            answer: '2. merchant (e, a) · 3. i. Contraction · ii. Possession · 4. court, diamond, incident, rich · 9. thief, diamond, precious, moment',
+          },
+          {
+            kind: 'mcq',
+            id: 'u07-p6',
+            number: 6,
+            prompt: 'My friends Ram and Ravi were making paper boats. The underlined words are in which tense?',
+            options: [{label: 'A) Simple Past Tense'}, {label: 'B) Past Continuous Tense'}, {label: 'C) Simple Future Tense'}, {label: 'D) Present Continuous Tense'}],
+            correctIndex: 1,
+          },
+          {
+            kind: 'reveal-answer',
+            id: 'u07-p7',
+            number: 7,
+            prompt: '7. The children (was / were) playing. · 8. i. Sarada ___ (write) an exam. ii. Madhu ___ (read) a book. · 13. Sequence events (1–4).',
+            answer: '7. were · 8. i. was writing · ii. was reading · 13. (1) Stole diamonds · (2) Went to Akbar’s court · (3) Gave equal sticks · (4) Thief cut stick shorter by 2 inches.',
+          },
+          {
+            kind: 'mcq',
+            id: 'u07-p11',
+            number: 11,
+            prompt: 'Who stole the merchant’s precious diamonds in the story?',
+            options: [{label: 'A) A forest robber'}, {label: 'B) Birbal'}, {label: 'C) King Akbar'}, {label: 'D) One of his servants'}],
+            correctIndex: 3,
+          },
+          {
+            kind: 'mcq',
+            id: 'u07-p15',
+            number: 15,
+            prompt: 'In the Parents’ Meeting Invitation, who is attending as the chief guest?',
+            options: [{label: 'A) The Headmaster'}, {label: 'B) The Mandal Educational Officer'}, {label: 'C) The District Collector'}, {label: 'D) Birbal'}],
+            correctIndex: 1,
+          },
+          {
+            kind: 'mcq',
+            id: 'u07-p20',
+            number: 20,
+            prompt: 'From ‘Chirpy and The Crow’, where did the crow keep the new food after listening to Chirpy’s wisdom?',
+            options: [{label: 'A) In the dry pond'}, {label: 'B) Under the sand'}, {label: 'C) In a hollow tree'}, {label: 'D) In a nest'}],
+            correctIndex: 2,
+          },
+        ],
       },
     },
   ],
