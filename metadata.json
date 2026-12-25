@@ -1,0 +1,6 @@
+{
+  "name": "డిజిటల్ మన బడి — Class 4 PWA",
+  "description": "An installable offline-first Telugu, English, Maths, and EVS learning app for Class 4 students with Textbook and Workbook modules, voice read-aloud, interactive activities, and student ID card.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

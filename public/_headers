@@ -1,0 +1,26 @@
+# Cloudflare Pages caching & security headers for Digital Mana Badi PWA
+
+# Always check for updated app shell & service worker
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache
+
+# Long-term cache for fingerprinted Vite build assets
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Fast repeat caching for MP3 songs & static icons
+/audio/*
+  Cache-Control: public, max-age=604800
+/images/*
+  Cache-Control: public, max-age=604800
+
+# Baseline browser security headers
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

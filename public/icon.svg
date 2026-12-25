@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Digital Mana Badi">
+  <rect width="128" height="128" rx="28" fill="#0d734c"/>
+  <path d="M24 38h20c9 0 16 4 20 11 4-7 11-11 20-11h20v54H84c-8 0-15 3-20 9-5-6-12-9-20-9H24V38z" fill="#ffffff"/>
+  <path d="M31 44h13c8 0 14 4 17 10v34c-5-4-11-6-17-6H31V44zm66 0H84c-8 0-14 4-17 10v34c5-4 11-6 17-6h13V44z" fill="#f5b700"/>
+  <path d="M64 26c6 5 9 11 9 17 0 6-4 11-9 14-5-3-9-8-9-14 0-6 3-12 9-17z" fill="#23a06c"/>
+  <path d="M64 56v34" stroke="#0d734c" stroke-width="4" stroke-linecap="round"/>
+</svg>

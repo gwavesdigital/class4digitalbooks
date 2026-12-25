@@ -1,0 +1,418 @@
+export interface FrontMatterIndexRow {
+  sno: string;
+  title: string;
+  focus: string;
+  month?: string;
+  page: string;
+  lessonId?: string;
+}
+
+export interface FrontMatterSection {
+  id: string;
+  label: string;
+  emoji: string;
+  title: string;
+  subtitle?: string;
+  image?: string;
+  secondaryImage?: string;
+  secondaryCaption?: string;
+  speakLang?: 'te-IN' | 'en-IN';
+  paragraphs?: string[];
+  bullets?: {heading?: string; text: string}[];
+  verses?: {
+    title: string;
+    lang: 'te-IN' | 'en-IN';
+    lines: string[];
+    author?: string;
+    audioSrc?: string;
+  }[];
+  subjectTable?: {sno: string; subject: string; pages: string}[];
+  indexRows?: FrontMatterIndexRow[];
+  indexNote?: string;
+  groupedBullets?: {group: string; items: string[]}[];
+  gallery?: {image: string; caption?: string}[];
+}
+
+export const FRONT_MATTER_SECTIONS: FrontMatterSection[] = [
+  {
+    id: 'cover',
+    label: 'ముఖచిత్రం',
+    emoji: '📘',
+    title: '4వ తరగతి · సెమిస్టర్ – 2 (భాషలు)',
+    subtitle: 'తెలుగు వికాసం – 4 · English – Blossoms – 4',
+    image: '/images/textbook/front/c4_cover_front.jpg',
+    secondaryImage: '/images/textbook/front/c4_cover_full.jpg',
+    secondaryCaption: 'Department of School Education · Samagra Shiksha · SCERT AP (LEAP)',
+    speakLang: 'te-IN',
+    paragraphs: [
+      'ఆంధ్రప్రదేశ్ ప్రభుత్వ పాఠశాల విద్యాశాఖ — సమగ్ర శిక్ష & SCERT AP (LEAP) 4వ తరగతి సెమిస్టర్ 2 భాషల పాఠ్యపుస్తకం (తెలుగు వికాసం – 4 మరియు English – Blossoms – 4).',
+      'First Published 2020 · New Impression 2021–2026 · Free distribution by Government of Andhra Pradesh.',
+    ],
+    subjectTable: [
+      {sno: '1', subject: 'తెలుగు వికాసం – 4', pages: '1 – 44'},
+      {sno: '2', subject: 'ENGLISH – BLOSSOMS – 4', pages: '45 – 107'},
+    ],
+  },
+  {
+    id: 'index',
+    label: 'విషయసూచిక',
+    emoji: '🗂️',
+    title: 'తెలుగు వికాసం – 4వ తరగతి (సెమిస్టర్ – 2)',
+    subtitle: 'విషయసూచిక · పాఠాలు 6–10 & పునశ్చరణ (QR: Teacher U8J4H5 · Student D3Z5M9)',
+    speakLang: 'te-IN',
+    indexRows: [
+      {
+        sno: '6',
+        title: 'ముగ్గుల్లో సంక్రాంతి',
+        focus: 'సంస్కృతీ సంప్రదాయాలు · వ్యాసం',
+        month: 'నవంబర్',
+        page: '1–11',
+        lessonId: 'te-c4-l06',
+      },
+      {
+        sno: '7',
+        title: 'పద్యరత్నాలు',
+        focus: 'నైతిక, మానవీయ విలువలు · పద్యం',
+        month: 'డిసెంబర్',
+        page: '12–21',
+        lessonId: 'te-c4-l07',
+      },
+      {
+        sno: '8',
+        title: 'బారిష్టర్ పార్వతీశం',
+        focus: 'హాస్యం · కథనం',
+        month: 'జనవరి',
+        page: '22–33',
+      },
+      {
+        sno: '9',
+        title: 'రాజు – కవి',
+        focus: 'సామాజిక అంశం · పద్యకథ',
+        month: 'ఫిబ్రవరి',
+        page: '34–43',
+      },
+      {
+        sno: '10',
+        title: 'భావనాపటం',
+        focus: 'సమగ్ర సమీక్ష',
+        month: 'ఫిబ్రవరి',
+        page: '44',
+      },
+    ],
+    indexNote: 'పునశ్చరణ: మార్చి, ఏప్రిల్ · పాఠం 6 పూర్తయింది · పాఠం 7 పార్ట్ 1 (pp. 12–17) చేర్చబడింది.',
+  },
+  {
+    id: 'preface',
+    label: 'రాజ్యాంగం & RTE',
+    emoji: '⚖️',
+    title: 'భారత రాజ్యాంగం · పౌర విధులు · RTE 2009',
+    subtitle: 'Preamble · Article 51A · ఉచిత నిర్బంధ ప్రాథమిక విద్యాహక్కు చట్టం',
+    image: '/images/textbook/front/c4_constitution.jpg',
+    speakLang: 'te-IN',
+    bullets: [
+      {heading: '(ఎ)', text: 'రాజ్యాంగమునకు బద్ధుడై ఉండుట, దాని ఆదర్శాలను, సంస్థలను, జాతీయ పతాకమును, జాతీయ గీతమును గౌరవించుట;'},
+      {heading: '(బి)', text: 'జాతీయ స్వాతంత్ర్య పోరాటమునకు స్ఫూర్తినిచ్చిన ఉన్నతాదర్శములను హృదయమందు ఉంచుకొని వాటిని అనుసరించుట;'},
+      {heading: '(సి)', text: 'భారత సార్వభౌమత్వం, ఐక్యత, అఖండతను సమర్థించుచు మరింత సంరక్షించుట;'},
+      {heading: '(డి)', text: 'దేశమును రక్షించుట మరియు కోరినపుడు జాతి సేవ చేయుట;'},
+      {heading: '(ఇ)', text: 'భారత ప్రజల మధ్య మత, భాష, ప్రాంతీయ, వర్గ వైవిధ్యములను అధిగమించి సామరస్యమును, సోదర భావమును పెంపొందించుట, స్త్రీల గౌరవం తగ్గించే ఆచారములను విడనాడుట;'},
+      {heading: '(ఎఫ్)', text: 'మన ఉమ్మడి సంస్కృతిని, సుసంపన్న సంప్రదాయాలను గౌరవించి రక్షించుట;'},
+      {heading: '(జి)', text: 'అడవులు, సరస్సులు, నదులు, అటవీ జంతువులతో సహా ప్రాకృతిక పరిసరాలను కాపాడి అభివృద్ధి చేయుట మరియు సమస్త జీవుల యెడల కరుణార్ద్రత కలిగి ఉండుట;'},
+      {heading: '(హెచ్)', text: 'శాస్త్రీయ దృక్పథాన్ని, మానవతావాదాన్ని, జిజ్ఞాసను, సంస్కరణ తత్వాన్ని పెంపొందించుకొనుట;'},
+      {heading: '(ఐ)', text: 'ప్రజల ఆస్తిని సంరక్షించుట, హింసను విడనాడుట;'},
+      {heading: '(జె)', text: 'ప్రయత్నాలు, సాధనల ఉన్నతస్థాయిలను నిరంతరం అందుకొనునట్లుగా వైయక్తిక, సమిష్టి కార్య రంగాలన్నింటిలో శ్రేష్టత కోసం కృషి చేయుట ప్రాథమిక కర్తవ్యమై ఉండవలెను;'},
+      {heading: '(కె)', text: 'ఆరు నుండి పద్నాలుగు సంవత్సరముల వయస్సు కలిగిన బాలురు లేదా బాలికకు తల్లి తండ్రి లేదా సంరక్షకునిగానున్న వ్యక్తి తన బిడ్డ లేదా సంరక్షణాపాత్రుడు తన సంరక్షితునికి విద్యాభ్యాస అవకాశములు కల్పించవలెను.'},
+    ],
+    groupedBullets: [
+      {
+        group: 'ఉచిత నిర్బంధ ప్రాథమిక విద్యాహక్కు చట్టం RTE, 2009 (6–14 సంవత్సరాలు · ఏప్రిల్ 1, 2010)',
+        items: [
+          'పిల్లలందరికీ అందుబాటులో పాఠశాలలను ఏర్పాటుచేయాలి మరియు మౌలిక వసతులు కల్పించాలి.',
+          'పిల్లలందరినీ వయస్సుకు తగిన తరగతిలో చేర్పించాలి; ఎటువంటి రుసుము, ఛార్జీలు వసూలు చేయరాదు.',
+          'పిల్లలను శారీరకంగా, మానసికంగా హింసించరాదు; బడిలో చేరిన పిల్లల పేరు తీసివేయడం, అదే తరగతిలో కొనసాగించడం చేయరాదు.',
+          'పిల్లలు నిర్దేశించిన సామర్థ్యాలు సాధించేలా బోధనాభ్యసనం, మూల్యాంకనం ఉండాలి.',
+          'బలహీన వర్గాలకు, ప్రతికూల పరిస్థితులను ఎదుర్కొంటున్న పిల్లలకు ఏ విధమైన వివక్షతకు గురికాకుండా చూడాలి.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'telugu-talli',
+    label: 'మా తెలుగు తల్లి',
+    emoji: '🪔',
+    title: 'మా తెలుగు తల్లి',
+    subtitle: 'రచన: శంకరంబాడి సుందరాచారి (Page ii)',
+    image: '/desageethalu/telugu-thalli.webp',
+    speakLang: 'te-IN',
+    verses: [
+      {
+        title: 'మా తెలుగు తల్లి (Maa Telugu Talli)',
+        lang: 'te-IN',
+        author: '— శంకరంబాడి సుందరాచారి',
+        audioSrc: '/audio/telugu-thalli.mp3',
+        lines: [
+          'మా తెలుగు తల్లికి మల్లెపూదండ',
+          'మా కన్నతల్లికి మంగళారతులు',
+          'కడుపులో బంగారు కనుచూపులో కరుణ',
+          'చిరునవ్వులో సిరులు దొరలించు మా తల్లి',
+          'గలగలా గోదారి కదలిపోతుంటేను',
+          'బిరబిరా కృష్ణమ్మ పరుగులిడుతుంటేను',
+          'బంగారు పంటలే పండుతాయి',
+          'మురిపాల ముత్యాలు దొరలుతాయి',
+          'అమరావతీ నగర అపురూప శిల్పాలు',
+          'త్యాగయ్య గొంతులో తారాడు నాదాలు',
+          'తిక్కయ్య కలములో తియ్యందనాలు',
+          'నిత్యమై, నిఖిలమై నిలిచియుండేదాక',
+          'రుద్రమ్మ భుజశక్తీ, మల్లమ్మ పతిభక్తి',
+          'తిమ్మరుసు ధీయుక్తి, కృష్ణరాయల కీర్తి',
+          'మా చెవుల రింగుమని మారుమ్రోగేదాక',
+          'నీ ఆటలే ఆడుతాం – నీ పాటలే పాడుతాం',
+          'జై తెలుగు తల్లీ! జై తెలుగు తల్లీ! జై తెలుగు తల్లీ!',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'songs',
+    label: 'గీతాలు, ప్రతిజ్ఞ',
+    emoji: '🇮🇳',
+    title: 'వందేమాతరం · జాతీయ గీతం · ప్రతిజ్ఞ',
+    subtitle: 'Pages iii–iv · పింగళి వెంకయ్య గారి రూపకల్పన',
+    image: '/images/front/flag.jpg',
+    secondaryImage: '/images/front/pingali.jpg',
+    secondaryCaption:
+      'పింగళి వెంకయ్యగారు 1876 ఆగస్టు 2న కృష్ణా జిల్లాలోని భట్లపెనుమర్రు గ్రామంలో జన్మించారు. 1921లో విజయవాడలో జరిగిన భారత జాతీయ కాంగ్రెస్ సమావేశంలో మహాత్మా గాంధీజీకి జెండా నమూనాను సమర్పించారు.',
+    verses: [
+      {
+        title: 'వందేమాతరం (Telugu)',
+        lang: 'te-IN',
+        author: '— బంకించంద్ర ఛటర్జీ',
+        audioSrc: '/audio/vande-mataram.mp3',
+        lines: [
+          'వందేమాతరం! సుజలాం సుఫలాం మలయజ శీతలాం,',
+          'సస్యశ్యామలాం మాతరం! వందేమాతరం!',
+          'శుభ్రజ్యోత్స్న పులకితయామినీం,',
+          'ఫుల్ల కుసుమిత ద్రుమదల శోభినీం',
+          'సుహాసినీం సుమధుర భాషిణీం,',
+          'సుఖదాం వరదాం మాతరం! వందేమాతరం!',
+        ],
+      },
+      {
+        title: 'Vande Mataram (English)',
+        lang: 'en-IN',
+        author: '— Bankimchandra Chatterji',
+        audioSrc: '/audio/vande-mataram.mp3',
+        lines: [
+          'Vande Mataram! Sujalam, suphalam, malayaja shitalam,',
+          'Shasyashyamalam, Mataram! Vande Mataram!',
+          'Shubhrajyotsna pulakitayaminim,',
+          'Phullakusumita drumadala shobhinim,',
+          'Suhasinim sumadhura bhashinim,',
+          'Sukhadam varadam, Mataram! Vande Mataram, Vande Mataram!',
+        ],
+      },
+      {
+        title: 'జాతీయ గీతం (జనగణమన)',
+        lang: 'te-IN',
+        author: '— రవీంద్రనాథ్ ఠాగూర్',
+        audioSrc: '/audio/jana-gana-mana.mp3',
+        lines: [
+          'జనగణమన అధినాయక జయహే! భారత భాగ్యవిధాతా!',
+          'పంజాబ, సింధు, గుజరాత, మరాఠా, ద్రావిడ, ఉత్కళ, వంగ!',
+          'వింధ్య, హిమాచల, యమునా, గంగా! ఉచ్ఛల జలధి తరంగ!',
+          'తవ శుభనామే జాగే! తవ శుభ ఆశిష మాగే! గాహే తవ జయగాథా!',
+          'జనగణ మంగళదాయక జయహే! భారత భాగ్య విధాతా!',
+          'జయహే! జయహే! జయహే! జయ జయ జయ జయహే!!',
+        ],
+      },
+      {
+        title: 'Our National Anthem (English)',
+        lang: 'en-IN',
+        author: '— Rabindranath Tagore',
+        audioSrc: '/audio/jana-gana-mana.mp3',
+        lines: [
+          'Jana-gana-mana-adhinayaka jaya he, Bharata-bhagya-vidhata',
+          'Panjaba-Sindhu-Gujarata-Maratha, Dravida-Utkala-Banga',
+          'Vindhya-Himachala-Yamuna-Ganga, uchchala-jaladhi-taranga',
+          'Tava Subha name jage, tava subha asisa mage, gahe tava jaya-gatha.',
+          'Jana-gana-mangala-dayaka jaya he, Bharata-bhagya-vidhata.',
+          'Jaya he, Jaya he, Jaya he, jaya jaya jaya jaya he.',
+        ],
+      },
+      {
+        title: 'ప్రతిజ్ఞ (Telugu)',
+        lang: 'te-IN',
+        author: '— పైడిమర్రి వెంకట సుబ్బారావు',
+        audioSrc: '/audio/pledge-telugu.mp3',
+        lines: [
+          '“భారతదేశం నా మాతృభూమి. భారతీయులందరూ నా సహోదరులు.',
+          'నేను నా దేశాన్ని ప్రేమిస్తున్నాను. సుసంపన్నమైన, బహువిధమైన నా దేశ వారసత్వ సంపద నాకు గర్వకారణం.',
+          'దీనికి అర్హత పొందడానికై సర్వదా నేను కృషి చేస్తాను.',
+          'నా తల్లిదండ్రుల్ని, ఉపాధ్యాయుల్ని, పెద్దలందర్నీ గౌరవిస్తాను. ప్రతివారితోనూ మర్యాదగా నడుచుకొంటాను. జంతువులపట్ల దయతో ఉంటాను.',
+          'నా దేశంపట్ల, నా ప్రజలపట్ల సేవానిరతితో ఉంటానని ప్రతిజ్ఞ చేస్తున్నాను.',
+          'వారి శ్రేయోభివృద్ధే నా ఆనందానికి మూలం.”',
+        ],
+      },
+      {
+        title: 'National Pledge (English)',
+        lang: 'en-IN',
+        author: '— Pydimarri Venkata Subba Rao',
+        audioSrc: '/audio/pledge-english.mp3',
+        lines: [
+          '“India is my country. All Indians are my brothers and sisters.',
+          'I love my country and I am proud of its rich and varied heritage. I shall always strive to be worthy of it.',
+          'I shall give my parents, teachers and all elders respect, and treat everyone with courtesy. I shall be kind to animals.',
+          'To my country and my people, I pledge my devotion. In their well-being and prosperity alone lies my happiness.”',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'gandhi',
+    label: 'NEP & గాంధీజీ',
+    emoji: '🕊️',
+    title: 'NEP-2020 మరియు NCF-SE-2023లో భాషా విద్య దృక్పథం',
+    subtitle: 'Page v · గాంధీజీ తలిస్మాన్ (ఆత్మపరిశీలన సూత్రం)',
+    image: '/images/front/gandhi.jpg',
+    speakLang: 'te-IN',
+    paragraphs: [
+      'భాషావిద్య పిల్లల మేధస్సు, భావప్రకటన, సామాజిక, సాంస్కృతిక అభివృద్ధికి మౌలిక ఆధారం. భాష ద్వారా పిల్లలు వినడం, మాట్లాడటం, చదవడం, రాయడం వంటి నైపుణ్యాలను అలవర్చుకొని తమ ఆలోచనలు స్పష్టంగా వ్యక్తపరచగలుగుతారు.',
+      'NEP-2020 ప్రకారం భాషాభ్యసనం పిల్లల్లో సమర్థవంతమైన సంభాషణ సామర్థ్యాన్ని, సృజనాత్మక ఆలోచనను, పఠన-లేఖన నైపుణ్యాలను పెంపొందిస్తుంది. బహుభాషా విద్య పిల్లల ఆలోచనా శక్తిని విస్తరించి, భిన్న సంస్కృతులను గౌరవించే దృక్పథాన్ని పెంచుతుంది.',
+      'గాంధీజీ తలిస్మాన్: “నేను మీకు ఒక తలిస్మాన్ ఇస్తాను. మీరు ఎప్పుడైనా సందిగ్ధంలో ఉన్నప్పుడు లేదా మీ స్వార్థం అధికమైనప్పుడు మీరు చూసిన అత్యంత పేదవాడు, అత్యంత బలహీనుడైన వ్యక్తి ముఖాన్ని గుర్తు చేసుకొని, మీరు తీసుకొనే నిర్ణయం ఆ వ్యక్తికి ఏమైనా ఉపయోగపడుతుందా? అని మిమ్మల్ని మీరే ప్రశ్నించుకోండి. అప్పుడు మీ సందేహాలు తీరిపోతాయి, స్వార్థం కరిగిపోతుంది.”',
+    ],
+  },
+  {
+    id: 'goals',
+    label: 'పాఠ్య లక్ష్యాలు',
+    emoji: '🎯',
+    title: 'పాఠ్య ప్రణాళిక లక్ష్యాలు (Curricular Goals)',
+    subtitle: 'Page vi · CG-1 నుండి CG-5',
+    speakLang: 'te-IN',
+    groupedBullets: [
+      {
+        group: 'CG-1: మౌఖిక భాషా నైపుణ్యాలను పెంపొందించుకోవడం',
+        items: [
+          '1.1: వివిధ సందర్భాల్లో సులభంగా, అర్థవంతంగా సంభాషించగలగడం.',
+          '1.2: తరగతిలో చదివిన పాఠ్యాంశాల నుంచి కీలక అంశాలను సంక్షిప్తంగా వ్యక్తీకరించడం.',
+          '1.3: మౌఖిక ప్రదర్శనలు (చూడండి – చెప్పండి, అతిథులను ఆహ్వానించడం, సంక్షిప్త ప్రసంగాలు, చర్చలు) చేయగలగడం.',
+        ],
+      },
+      {
+        group: 'CG-2: పరిచిత, అపరిచిత రచనలు చదివి అర్థం చేసుకోవడం, వ్యక్తపరచడం',
+        items: [
+          '2.1: వివిధ రచనలను అర్థం చేసుకోవడానికి ఊహించడం, అంచనా వేయడం, దృశ్యీకరణ (Visualisation) అమలుచేయడం.',
+          '2.2: కీలక అంశాలను అర్థం చేసుకోవడం మరియు సారాంశాన్ని గ్రహించడం.',
+        ],
+      },
+      {
+        group: 'CG-3: సరళమైన, అర్థవంతమైన వాక్యాలు రాయగల సామర్థ్యం',
+        items: [
+          '3.1: వాక్యాలను క్రమంలో రాయడం, శీర్షికలు గుర్తించడం, ప్రారంభం/ముగింపు తెలుసుకోవడం, పేరాలు రూపొందించడం.',
+          '3.2: చదివిన తర్వాత అవగాహన, ఆలోచనలు స్పష్టంగా వ్యక్తపరిచే పేరాలు రాయడం.',
+          '3.3: పోస్టర్లు, ఆహ్వాన పత్రాలు, సరళమైన కవితలు, కథలు, సంభాషణలు రూపొందించడం.',
+          '3.4: రచనలో తగిన వ్యాకరణం, సరైన వాక్య నిర్మాణాన్ని ఉపయోగించడం.',
+        ],
+      },
+      {
+        group: 'CG-4: విస్తృతమైన పదసంపదను సంపాదించడం',
+        items: [
+          '4.1: పదాల అర్థాలను చర్చిస్తూ, వివిధ రకాల రచనలను చదవడం ద్వారా పదసంపదను అభివృద్ధి చేయడం.',
+          '4.2: ఇతర విషయాలను వినడం మరియు చదవడం ద్వారా పదాల అర్థాలను చర్చించి పదసంపదను అభివృద్ధి చేయడం.',
+        ],
+      },
+      {
+        group: 'CG-5: చదవడంలో ఆసక్తి మరియు అభిరుచిని అభివృద్ధి చేయడం',
+        items: [
+          '5.1: ఇంట్లో చదవడానికి గ్రంథాలయం నుండి క్రమం తప్పకుండా పుస్తకాలను తీసుకోవడం.',
+          '5.2: గ్రంథాలయంలోని పుస్తకాలను చదవడంలో ఆసక్తిని ప్రదర్శించడం.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'outcomes',
+    label: 'అభ్యసన ఫలితాలు',
+    emoji: '🌟',
+    title: 'ఆశించిన అభ్యసన ఫలితాలు (Learning Outcomes)',
+    subtitle: 'Page vii · 7 ప్రధాన సామర్థ్యాలు',
+    speakLang: 'te-IN',
+    groupedBullets: [
+      {
+        group: '1. వినడం, ఆలోచించి మాట్లాడడం',
+        items: [
+          'విన్న, చూసిన, చదివిన అంశాలను క్రమపద్ధతిలో సొంతమాటల్లో చెప్పాలి.',
+          'గేయాలు, పాటలు, కథలు, సంభాషణలు, చిత్రాల గురించి స్వేచ్ఛగా మాట్లాడాలి, ప్రశ్నించాలి, చర్చించాలి.',
+        ],
+      },
+      {
+        group: '2. చదవడం, వ్యక్తపరచడం',
+        items: [
+          'గేయం, కథ, సంభాషణ, కథనం, దరఖాస్తు, ఆత్మకథ, వ్యాసం, పద్యం ధారాళంగా చదవాలి.',
+          'వార్తా పత్రికలు, సమాచార పట్టికలు, బాలసాహిత్యం, ప్రకటనలు చదివి మాట్లాడాలి.',
+        ],
+      },
+      {
+        group: '3. పదజాలం',
+        items: [
+          'నూతన పదాలను సొంత వాక్యాల్లో ఉపయోగించాలి; నిఘంటువు ద్వారా అర్థాలు తెలుసుకోవాలి.',
+        ],
+      },
+      {
+        group: '4. స్వీయరచన',
+        items: [
+          'పాత్రలు, స్థలాలు, సంఘటనల సారాంశాలు మరియు పండుగల గురించి సొంత మాటల్లో రాయాలి.',
+        ],
+      },
+      {
+        group: '5. సృజనాత్మకత',
+        items: [
+          'గేయాలను, కథలను పొడిగించాలి; ఆహ్వాన పత్రాలు, ప్రకటన బోర్డులు, అభినందన పత్రాలు, మాస్క్‌లు తయారు చేయాలి.',
+        ],
+      },
+      {
+        group: '6. ప్రశంస',
+        items: [
+          'ఇతరుల ఆలోచనలను, సంస్కృతీ సంప్రదాయాలను గౌరవించి, మంచి పనులను అభినందించాలి.',
+        ],
+      },
+      {
+        group: '7. భాషాంశాలు',
+        items: [
+          'నామవాచకాలు, సర్వనామాలు, విశేషణాలు, క్రియ, కాలం, విభక్తి, అవ్యయం, విరామచిహ్నాలు గుర్తించి వాక్యాల్లో ఉపయోగించాలి.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'en-index',
+    label: 'English Index',
+    emoji: '📑',
+    title: 'English – Blossoms – 4 (Contents)',
+    subtitle: 'Pages 45–107 · Ready for English PDF batch upload',
+    speakLang: 'en-IN',
+    paragraphs: [
+      'According to the Semester-2 Languages Textbook overview (Page i), English – Blossoms – 4 covers printed pages 45–107. Upload its Contents & units in upcoming parts to populate clickable lessons here.',
+    ],
+  },
+  {
+    id: 'ma-index',
+    label: 'Maths Index',
+    emoji: '🔢',
+    title: 'Maths Class 4 (గణితం) — Contents',
+    subtitle: 'Ready for Table of Contents PDF upload',
+    speakLang: 'en-IN',
+    paragraphs: [
+      'Upload the Contents / Index pages from your 4 TB Maths + EVS (306 pp) and 4 WB Maths + EVS (174 pp) PDFs to populate all clickable Class 4 Maths units here.',
+    ],
+  },
+  {
+    id: 'evs-index',
+    label: 'EVS Index',
+    emoji: '🌿',
+    title: 'EVS Class 4 (పరిసరాల విజ్ఞానం) — Contents',
+    subtitle: 'Bilingual · Ready for Table of Contents PDF upload',
+    speakLang: 'te-IN',
+    paragraphs: [
+      'Upload the Contents / Index pages from your 4 TB Maths + EVS (306 pp) and 4 WB Maths + EVS (174 pp) PDFs to populate all clickable Class 4 EVS chapters here.',
+    ],
+  },
+];
